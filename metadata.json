@@ -1,0 +1,5 @@
+{
+  "name": "SkyBoard Live",
+  "description": "A real-time flight information display system (FIDS) using OpenSky Network data with automatic status inference and customizable layouts.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,2 @@
+
+export const AVIATIONSTACK_API_KEY = '0ad131e1816bee067598cc3a5e7a8752';
